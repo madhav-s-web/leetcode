@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/madhav-s-web/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/madhav-s-web/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0008-string-to-integer-atoi](https://github.com/madhav-s-web/leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/madhav-s-web/leetcode/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/madhav-s-web/leetcode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/madhav-s-web/leetcode/tree/master/0049-group-anagrams) |
