@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/madhav-s-web/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/madhav-s-web/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/madhav-s-web/leetcode/tree/master/3522-calculate-score-after-performing-instructions) |
+| [3523-make-array-non-decreasing](https://github.com/madhav-s-web/leetcode/tree/master/3523-make-array-non-decreasing) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/madhav-s-web/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3693-climbing-stairs-ii](https://github.com/madhav-s-web/leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/madhav-s-web/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/madhav-s-web/leetcode/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madhav-s-web/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/madhav-s-web/leetcode/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
+| [3523-make-array-non-decreasing](https://github.com/madhav-s-web/leetcode/tree/master/3523-make-array-non-decreasing) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/madhav-s-web/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/madhav-s-web/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/madhav-s-web/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/madhav-s-web/leetcode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/madhav-s-web/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/madhav-s-web/leetcode/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
+| [3523-make-array-non-decreasing](https://github.com/madhav-s-web/leetcode/tree/master/3523-make-array-non-decreasing) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -437,4 +440,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/madhav-s-web/leetcode/tree/master/0022-generate-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [3523-make-array-non-decreasing](https://github.com/madhav-s-web/leetcode/tree/master/3523-make-array-non-decreasing) |
 <!---LeetCode Topics End-->
