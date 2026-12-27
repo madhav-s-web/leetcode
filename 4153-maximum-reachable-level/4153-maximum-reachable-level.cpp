@@ -1,15 +1,17 @@
 class Solution {
 public:
     int maxLevel(int x, int fastRate, int slowRate, int t) {
-        while ( x < 70  &&  t >= fastRate ) {
-          x++;
-          t=t-fastRate;
+        if (x < 70) {
+            int steps = min(70 - x, t / fastRate);
+            x += steps;
+            t -= steps * fastRate;
         }
-        while( x >= 70 && t >= slowRate ){
-         x++;
-         t=t-slowRate;
+
+        if (x >= 70 && x < 100) {
+            int steps = min(100 - x, t / slowRate);
+            x += steps;
         }
-        if(x>100)return 100;
-        return x;
+
+        return min(x, 100);
     }
 };
