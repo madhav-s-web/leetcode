@@ -9,14 +9,23 @@
 class Solution {
 public:
     ListNode *detectCycle(ListNode *head) {
-       unordered_map<ListNode*, int> mpp;
-       if(head==nullptr)return NULL;
-        ListNode* temp = head;
-        while(temp->next!=nullptr){
-            mpp[temp]++;
-            if(mpp[temp]>1)return temp;
-            temp=temp->next;
+      ListNode *slow=head;
+
+      ListNode *  fast=head;
+      while(fast!=nullptr && fast->next!=nullptr){
+        fast=fast->next->next;
+        slow=slow->next;
+        if(fast==slow){
+            slow=head;
+            while(slow!=fast){
+                fast=fast->next;
+            slow=slow->next;
+            }
+        
+            if(fast==slow)return slow;
         }
-        return nullptr;
+        
+      }
+       return nullptr;
     }
 };
