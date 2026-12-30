@@ -10,9 +10,7 @@ public:
                                    
                 st.push(s[i]);
             }
-            else if (!st.empty() && (abs(st.top() - s[i]) == 1 ||
-                                   (s[i] == 'a' && st.top() == 'z') ||
-                                   (s[i] == 'z' && st.top() == 'a') ) ) {
+            else  {
                
                 st.pop();
             }
