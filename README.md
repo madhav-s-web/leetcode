@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/madhav-s-web/leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/madhav-s-web/leetcode/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/madhav-s-web/leetcode/tree/master/1921-eliminate-maximum-number-of-monsters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhav-s-web/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/madhav-s-web/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/madhav-s-web/leetcode/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/madhav-s-web/leetcode/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/madhav-s-web/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/madhav-s-web/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/madhav-s-web/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhav-s-web/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/madhav-s-web/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/madhav-s-web/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/madhav-s-web/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/madhav-s-web/leetcode/tree/master/0740-delete-and-earn) |
 | [0767-reorganize-string](https://github.com/madhav-s-web/leetcode/tree/master/0767-reorganize-string) |
 | [0904-fruit-into-baskets](https://github.com/madhav-s-web/leetcode/tree/master/0904-fruit-into-baskets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhav-s-web/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/madhav-s-web/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/madhav-s-web/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/madhav-s-web/leetcode/tree/master/3522-calculate-score-after-performing-instructions) |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/madhav-s-web/leetcode/tree/master/0229-majority-element-ii) |
 | [0767-reorganize-string](https://github.com/madhav-s-web/leetcode/tree/master/0767-reorganize-string) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/madhav-s-web/leetcode/tree/master/1221-split-a-string-in-balanced-strings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhav-s-web/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3843-first-element-with-unique-frequency](https://github.com/madhav-s-web/leetcode/tree/master/3843-first-element-with-unique-frequency) |
 | [3848-check-digitorial-permutation](https://github.com/madhav-s-web/leetcode/tree/master/3848-check-digitorial-permutation) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/madhav-s-web/leetcode/tree/master/3852-smallest-pair-with-different-frequencies) |
